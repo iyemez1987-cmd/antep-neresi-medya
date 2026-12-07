@@ -11,7 +11,7 @@
 ## Yedekte (sırası bekleyen)
 | No | Yer | Dosya |
 |----|-----|-------|
-| 4 | Şehitkamil Devlet Hastanesi | videolar/yedek-video4.mp4 |
+| 4 | Şehitkamil Devlet Hastanesi (ilçe: Şehitkamil) | videolar/yedek-video4.mp4 |
 | 5 | Tül Kahvesi | videolar/yedek-video5.mp4 |
 | 7 | Karataş merkez (tramvay kavşağı) | videolar/yedek-video7.mp4 |
 | 8 | Şahinbey Millet Kütüphanesi / Kongre ve Sanat Merkezi | videolar/yedek-video8.mp4 |
