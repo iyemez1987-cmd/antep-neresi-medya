@@ -17,3 +17,4 @@
 | 8 | Şahinbey Millet Kütüphanesi / Kongre ve Sanat Merkezi | videolar/yedek-video8.mp4 |
 | 9 | Güvercinler — Şahinbey (Akkent) Millet Camii meydanı (seri 1. gün) | videolar/yedek-video9.mp4 |
 | 10 | Şahinbey (Akkent) Millet Camii (seri 2. gün, 9'dan sonra) | videolar/yedek-video10.mp4 |
+| 11 | Güneş Karataş Kavşağı | videolar/yedek-video11.mp4 |
