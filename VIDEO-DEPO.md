@@ -12,7 +12,7 @@
 | No | Yer | Dosya |
 |----|-----|-------|
 | 4 | Şehitkamil Devlet Hastanesi (ilçe: Şehitkamil) | videolar/yedek-video4.mp4 |
-| 5 | Tül Kahvesi | videolar/yedek-video5.mp4 |
+| 5 | Tül Kahvesi (ilçe: Şehitkamil) | videolar/yedek-video5.mp4 |
 | 7 | Karataş merkez (tramvay kavşağı) | videolar/yedek-video7.mp4 |
 | 8 | Şahinbey Millet Kütüphanesi / Kongre ve Sanat Merkezi | videolar/yedek-video8.mp4 |
 | 9 | Güvercinler — Şahinbey (Akkent) Millet Camii meydanı (seri 1. gün) | videolar/yedek-video9.mp4 |
