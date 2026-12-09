@@ -25,3 +25,4 @@
 | No | Yer | İlçe | Dosya |
 |----|-----|------|-------|
 | 14 | Şahinbey Belediyesi binası | Şahinbey | videolar/yayin-video14.mp4 |
+| 15 | Şehreküstü Kavşağı (güvercinler, kediler) | Şahinbey | videolar/yayin-video15.mp4 |
