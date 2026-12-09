@@ -32,4 +32,4 @@
 | 19 | Gazikent, Bossan Hastanesi civarı | Şehitkamil | videolar/yayin-video19.mp4 |
 | 20 | Anpa Gross 27 AVM (lunapark yanı) — ilçe bekleniyor, ipucusuz | ? | (hook eklenmedi) |
 | 21 | Günsev Oto AVM | Şehitkamil | videolar/yayin-video21.mp4 |
-| Hal-1..4 | Gaziantep Sebze Hali (GATEM) — 4 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..4.mp4 |
+| Hal-1..3 | Gaziantep Sebze Hali (GATEM) — 3 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..3.mp4 |
