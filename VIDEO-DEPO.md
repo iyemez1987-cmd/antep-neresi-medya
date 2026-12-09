@@ -20,3 +20,4 @@
 | 11 | Güneş Karataş Kavşağı | videolar/yedek-video11.mp4 |
 | 12 | Selçuklu Gençlik Merkezi (Şahinbey) | videolar/yedek-video12.mp4 |
 | 13 | Yaşar Torun Gençlik Merkezi / Hasan Hoca Vakfı | videolar/yedek-video13.mp4 |
+| 14 | Şahinbey Belediyesi binası (Şahinbey) | videolar/yayin-video14.mp4 |
