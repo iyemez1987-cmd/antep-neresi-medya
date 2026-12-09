@@ -27,3 +27,4 @@
 | 14 | Şahinbey Belediyesi binası | Şahinbey | videolar/yayin-video14.mp4 |
 | 15 | Şehreküstü Kavşağı (güvercinler, kediler) | Şahinbey | videolar/yayin-video15.mp4 |
 | 16 | Ünaldı Kavşağı (kullanıcı adından emin değil, Düztepe/25 Aralık yönü) | Şahinbey | videolar/yayin-video16.mp4 |
+| 17 | TÜV Türk Araç Muayene İstasyonu | Şehitkamil | videolar/yayin-video17.mp4 |
