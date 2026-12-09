@@ -30,3 +30,6 @@
 | 17 | TÜV Türk Araç Muayene İstasyonu | Şehitkamil | videolar/yayin-video17.mp4 |
 | 18 | KÜSGET Sanayi Sitesi (Ömer Hortum civarı) — beğenilirse paylaşılacak | Şehitkamil | videolar/yayin-video18.mp4 |
 | 19 | Gazikent, Bossan Hastanesi civarı | Şehitkamil | videolar/yayin-video19.mp4 |
+| 20 | Anpa Gross 27 AVM (lunapark yanı) — ilçe bekleniyor, ipucusuz | ? | (hook eklenmedi) |
+| 21 | Günsev Oto AVM | Şehitkamil | videolar/yayin-video21.mp4 |
+| Hal-1..4 | Gaziantep Sebze Hali (GATEM) — 4 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..4.mp4 |
