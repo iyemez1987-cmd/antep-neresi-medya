@@ -29,3 +29,4 @@
 | 16 | Ünaldı Kavşağı (kullanıcı adından emin değil, Düztepe/25 Aralık yönü) | Şahinbey | videolar/yayin-video16.mp4 |
 | 17 | TÜV Türk Araç Muayene İstasyonu | Şehitkamil | videolar/yayin-video17.mp4 |
 | 18 | KÜSGET Sanayi Sitesi (Ömer Hortum civarı) — beğenilirse paylaşılacak | Şehitkamil | videolar/yayin-video18.mp4 |
+| 19 | Gazikent, Bossan Hastanesi civarı | Şehitkamil | videolar/yayin-video19.mp4 |
