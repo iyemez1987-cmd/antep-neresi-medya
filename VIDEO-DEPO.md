@@ -34,3 +34,4 @@
 | 21 | Günsev Oto AVM | Şehitkamil | videolar/yayin-video21.mp4 |
 | Hal-1..3 | Gaziantep Sebze Hali (GATEM) — 3 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..3.mp4 |
 | 22 | Şehitkamil Nikah Salonu (SNS) | Şehitkamil | videolar/yayin-video22.mp4 |
+| 23 | Anka Hastanesi / Merinos kavşağı | Şehitkamil | videolar/yayin-video23.mp4 |
