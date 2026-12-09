@@ -35,3 +35,4 @@
 | Hal-1..3 | Gaziantep Sebze Hali (GATEM) — 3 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..3.mp4 |
 | 22 | Şehitkamil Nikah Salonu (SNS) | Şehitkamil | videolar/yayin-video22.mp4 |
 | 23 | Anka Hastanesi / Merinos kavşağı | Şehitkamil | videolar/yayin-video23.mp4 |
+| 24 | Eşref Bitlis Parkı (Merveşehir) | Şehitkamil | videolar/yayin-video24.mp4 |
