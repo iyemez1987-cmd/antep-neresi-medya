@@ -14,25 +14,29 @@
 | 10 | Akkent (Şahinbey) Millet Camii | Şahinbey | 8 Ara 2026 |
 | 12 | Selçuklu Gençlik Merkezi | Şahinbey | 8 Ara 2026 13:00 |
 | 4 | Şehitkamil Devlet Hastanesi | Şehitkamil | 8 Ara 2026 19:30 |
+| 7 | Karataş merkez (tramvay kavşağı) | Şahinbey | 9 Ara 13:00 |
+| 13 | Yaşar Torun Gençlik Merkezi / Hasan Hoca Vakfı | Şahinbey | 9 Ara 19:30 |
+| 17 | TÜV Muayene İstasyonu | Şehitkamil | 10 Ara 09:30 |
+| 15 | Şehreküstü Kavşağı | Şahinbey | 10 Ara 14:00 |
+| Hal-1 | Sebze Hali 1 | Şehitkamil | 10 Ara 20:00 |
+| 22 | Şehitkamil Nikah Salonu | Şehitkamil | 11 Ara 09:30 |
+| 14 | Şahinbey Belediyesi | Şahinbey | 11 Ara 14:00 |
+| 19 | Gazikent / Bossan Hastanesi | Şehitkamil | 11 Ara 20:00 |
 
-## Planlandı (Buffer)
+## Planlandı (Buffer) — günde 2 video (13:00 / 20:00)
 | No | Yer | İlçe | Zaman |
 |----|-----|------|-------|
-| 7 | Karataş merkez (tramvay kavşağı) | Şahinbey | 9 Ara 2026 13:00 |
-| 13 | Yaşar Torun Gençlik Merkezi / Hasan Hoca Vakfı | Şahinbey | 9 Ara 2026 19:30 |
+| 25 | Antep Lisesi / Ordu Caddesi (KARLI) | Şahinbey | 12 Ara 13:00 |
+| 24 | Eşref Bitlis Parkı (Merveşehir) | Şehitkamil | 12 Ara 20:00 |
+| Hal-2 | Sebze Hali 2 | Şehitkamil | 13 Ara 13:00 |
+| 16 | Ünaldı Kavşağı | Şahinbey | 13 Ara 20:00 |
+| 18 | KÜSGET Sanayi Sitesi | Şehitkamil | 14 Ara 13:00 |
+| 21 | Günsev Oto AVM | Şehitkamil | 14 Ara 20:00 |
+| Hal-3 | Sebze Hali 3 | Şehitkamil | 15 Ara 13:00 |
+| 23 | Anka Hastanesi / Merinos | Şehitkamil | 15 Ara 20:00 |
+| 20 | Anpa Gross 27 AVM | Şehitkamil | 16 Ara 13:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
 |----|-----|------|-------|
-| 14 | Şahinbey Belediyesi binası | Şahinbey | videolar/yayin-video14.mp4 |
-| 15 | Şehreküstü Kavşağı (güvercinler, kediler) | Şahinbey | videolar/yayin-video15.mp4 |
-| 16 | Ünaldı Kavşağı (kullanıcı adından emin değil, Düztepe/25 Aralık yönü) | Şahinbey | videolar/yayin-video16.mp4 |
-| 17 | TÜV Türk Araç Muayene İstasyonu | Şehitkamil | videolar/yayin-video17.mp4 |
-| 18 | KÜSGET Sanayi Sitesi (Ömer Hortum civarı) — beğenilirse paylaşılacak | Şehitkamil | videolar/yayin-video18.mp4 |
-| 19 | Gazikent, Bossan Hastanesi civarı | Şehitkamil | videolar/yayin-video19.mp4 |
-| 20 | Anpa Gross 27 AVM (lunapark yanı) | Şehitkamil | videolar/yayin-video20.mp4 |
-| 21 | Günsev Oto AVM | Şehitkamil | videolar/yayin-video21.mp4 |
-| Hal-1..3 | Gaziantep Sebze Hali (GATEM) — 3 farklı açı, haftaya yayılacak | Şehitkamil | videolar/yayin-hal1..3.mp4 |
-| 22 | Şehitkamil Nikah Salonu (SNS) | Şehitkamil | videolar/yayin-video22.mp4 |
-| 23 | Anka Hastanesi / Merinos kavşağı | Şehitkamil | videolar/yayin-video23.mp4 |
-| 24 | Eşref Bitlis Parkı (Merveşehir) | Şehitkamil | videolar/yayin-video24.mp4 |
+| — | (boş — yeni çekim gerekiyor, stok 16 Ara 13:00'te bitiyor) | | |
