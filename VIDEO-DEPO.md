@@ -37,6 +37,7 @@
 | 20 | Anpa Gross 27 AVM | Şehitkamil | 16 Ara 13:00 |
 | 26 | Gaziantep Üniversitesi önü / tramvay hattı (Cergibozanlar) | Şahinbey (kullanıcı ipucu) | 16 Ara 20:00 |
 | 27 | GAÜN Diş Hekimliği Fakültesi Kavşağı (heykel) | Şahinbey (kullanıcı ipucu) | 17 Ara 13:00 |
+| 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 17 Ara 20:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
