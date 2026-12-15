@@ -43,4 +43,4 @@
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
 |----|-----|------|-------|
-| — | (boş — yeni çekim gerekiyor, stok 16 Ara 13:00'te bitiyor) | | |
+| 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto, ipucu Nurdağı) | Nurdağı | videolar/yayin-video30.mp4 — yedek: başka video kalmazsa koy |
