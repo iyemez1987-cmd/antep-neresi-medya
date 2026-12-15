@@ -39,8 +39,9 @@
 | 27 | GAÜN Diş Hekimliği Fakültesi Kavşağı (heykel) | Şahinbey (kullanıcı ipucu) | 17 Ara 13:00 |
 | 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 17 Ara 20:00 |
 | 29 | Keferdiz Şelalesi (Sakçagözü) | Nurdağı | 15 Ara 20:00 |
+| 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto) | Nurdağı | 18 Ara 20:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
 |----|-----|------|-------|
-| 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto, ipucu Nurdağı) | Nurdağı | videolar/yayin-video30.mp4 — yedek: başka video kalmazsa koy |
+| — | (boş — yeni çekim gerekiyor, stok 18 Ara 20:00'de bitiyor) | | |
