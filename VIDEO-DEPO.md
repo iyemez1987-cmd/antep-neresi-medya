@@ -33,12 +33,12 @@
 | 18 | KÜSGET Sanayi Sitesi | Şehitkamil | 14 Ara 13:00 |
 | 21 | Günsev Oto AVM | Şehitkamil | 14 Ara 20:00 |
 | Hal-3 | Sebze Hali 3 | Şehitkamil | 15 Ara 13:00 |
-| 23 | Anka Hastanesi / Merinos | Şehitkamil | 15 Ara 20:00 |
+| 23 | Anka Hastanesi / Merinos | Şehitkamil | 18 Ara 13:00 |
 | 20 | Anpa Gross 27 AVM | Şehitkamil | 16 Ara 13:00 |
 | 26 | Gaziantep Üniversitesi önü / tramvay hattı (Cergibozanlar) | Şahinbey (kullanıcı ipucu) | 16 Ara 20:00 |
 | 27 | GAÜN Diş Hekimliği Fakültesi Kavşağı (heykel) | Şahinbey (kullanıcı ipucu) | 17 Ara 13:00 |
 | 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 17 Ara 20:00 |
-| 29 | Keferdiz Şelalesi (Sakçagözü) | Nurdağı | 18 Ara 13:00 |
+| 29 | Keferdiz Şelalesi (Sakçagözü) | Nurdağı | 15 Ara 20:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
