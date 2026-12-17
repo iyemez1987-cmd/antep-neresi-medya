@@ -40,8 +40,14 @@
 | 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 17 Ara 20:00 |
 | 29 | Keferdiz Şelalesi (Sakçagözü) | Nurdağı | 15 Ara 20:00 |
 | 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto) | Nurdağı | 18 Ara 20:00 |
+| 31 | Gaziantep Havalimanı | Oğuzeli | 19 Ara 13:00 |
+| 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 20 Ara 13:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
 |----|-----|------|-------|
-| — | (boş — yeni çekim gerekiyor, stok 18 Ara 20:00'de bitiyor) | | |
+| — | (boş — 19 ve 20 Ara 20:00 boş) | | |
+
+
+## Sıralama kuralı (kullanıcı)
+Aynı ilçeyi arka arkaya koyma; birbirine uzak yerleri dönüşümlü koy ki insanlar çeşitliliği hissetsin.
