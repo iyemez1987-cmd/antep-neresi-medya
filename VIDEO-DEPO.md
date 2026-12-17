@@ -37,12 +37,13 @@
 | 20 | Anpa Gross 27 AVM | Şehitkamil | 16 Ara 13:00 |
 | 26 | Gaziantep Üniversitesi önü / tramvay hattı (Cergibozanlar) | Şahinbey (kullanıcı ipucu) | 16 Ara 20:00 |
 | 27 | GAÜN Diş Hekimliği Fakültesi Kavşağı (heykel) | Şahinbey (kullanıcı ipucu) | 17 Ara 13:00 |
-| 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 19 Ara 13:00 |
+| 28 | 23 Nisan Mah. kuyulu yaşlı ağaç | Şahinbey | 19 Ara 20:00 |
 | 29 | Keferdiz Şelalesi (Sakçagözü) | Nurdağı | 15 Ara 20:00 |
-| 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto) | Nurdağı | YEDEK (Buffer taslak) |
+| 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto) | Nurdağı | 20 Ara 13:00 |
 | 31 | Gaziantep Havalimanı | Oğuzeli | 17 Ara 20:00 |
-| 33 | Hasan Kalyoncu Üniversitesi | Şahinbey | henüz planlanmadı (videolar/yayin-video33.mp4) |
-| 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 20 Ara 13:00 |
+| 33 | Hasan Kalyoncu Üniversitesi | Şahinbey | 20 Ara 20:00 |
+| 34 | Binevler üniversite yolu / Fıstık Araştırma (akşam gökyüzü) | Şahinbey | 18 Ara 20:00 |
+| 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 19 Ara 13:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
