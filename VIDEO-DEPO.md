@@ -42,8 +42,8 @@
 | 30 | Nurdağı deprem sonrası TOKİ konutları (sadece foto) | Nurdağı | 20 Ara 13:00 |
 | 31 | Gaziantep Havalimanı | Oğuzeli | 17 Ara 20:00 |
 | 33 | Hasan Kalyoncu Üniversitesi | Şahinbey | 20 Ara 20:00 |
-| 35 | Haznevi Külliyesi camii (Karpuzkaya/Telhüyük yakını, Maraş yolu) | Şehitkamil | DEPO (planlanmadı) |
-| 36 | Osmanlı Camii meydanı (Osmanlı Camii Gençlik Merkezi) | Şahinbey | DEPO (planlanmadı) |
+| 35 | Haznevi Külliyesi camii (Karpuzkaya/Telhüyük yakını, Maraş yolu) | Şehitkamil | 21 Ara 13:00 |
+| 36 | Osmanlı Camii meydanı (Osmanlı Camii Gençlik Merkezi) | Şahinbey | 21 Ara 20:00 |
 | 34 | Binevler üniversite yolu / Fıstık Araştırma (akşam gökyüzü) | Şahinbey | 18 Ara 20:00 |
 | 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 19 Ara 13:00 |
 
