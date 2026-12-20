@@ -58,31 +58,32 @@ Aynı ilçeyi arka arkaya koyma; birbirine uzak yerleri dönüşümlü koy ki in
 
 ## YouTube Shorts (kanal: Burası Antep'te Neresi, Buffer id 6b283aa601be4a856c8e0b37)
 Buffer ücretsiz plan: YouTube'da günde 1 gönderi, kanal başına en fazla 10 planlı gönderi. Threads çıkarıldı (20 Ara).
-Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 23–30 Ara 18:00: Hal-3, V12, V4, V7, Keferdiz, V13, V17, Antep Lisesi (karlı).
-Sırada (yer açıldıkça her gün 18:00, Buffer asset id):
-31 Ara Havalimanı Oğuzeli 6b23e6d85caa64f6ec042aa1
-1 Oca V15 Şahinbey 6b283b404068b6b35bd440fe
-2 Oca Hal-1 Şehitkamil 6b283b423bc763acbf48b63e
-3 Oca V14 Şahinbey 6b283b4dbe1551a467d479ed
-4 Oca Eşref Bitlis Şehitkamil 6b1c6fec4dc94599653b9cdc
-5 Oca V8 Şahinbey 6b283b5315ed6f0fc06d3d3d
-6 Oca V22 Şehitkamil 6b283b44be1551a467d479e1
-7 Oca Ünaldı Şahinbey 6b1c6fefda0a39739a515893
-8 Oca KÜSGET Şehitkamil 6b1c6ff0417b7a6da0f3f494
-9 Oca V9 Şahinbey 6b283b5515ed6f0fc06d3d3e
-10 Oca TOKİ Nurdağı 6b21857143c8388dcbab10c4
-11 Oca GAÜN Şahinbey 6b1e5e71199b1d116ca1a39d
-12 Oca V19 Şehitkamil 6b283b4fd7eb602cef3ed07b
-13 Oca V10 Şahinbey 6b283b577d05501a253cb40e
-14 Oca Havaalanı Kavşağı Oğuzeli 6b23e6d9568df911edac0de8
-15 Oca Diş Hekimliği Şahinbey 6b1e5e73f11c6c145ecf3334
-16 Oca Günsev Şehitkamil 6b1c6ff21e623e6e5af1af0d
-17 Oca V11 Şahinbey 6b283b59d7eb602cef3ed086
-18 Oca Hal-2 Şehitkamil 6b1c6fed1e623e6e5af1af07
-19 Oca Binevler Şahinbey 6b244174c5709232d8bfb207
-20 Oca V5 Şehitkamil 6b283b51d7eb602cef3ed07d
-21 Oca 23 Nisan Şahinbey 6b1e53abf11c6c145ecf2d4e
-22 Oca Anpa Şehitkamil 6b1c6ff6050d27359fec4d05
-23 Oca HKÜ Şahinbey 6b244173aff83a1dbb8d3ed5
-24 Oca Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
+Kullanıcı: "en çok tutanlardan başla" → sıra IG+TikTok izlenmesine göre.
+Yayınlandı: 20 Ara 23:37 23 Nisan ağaç (en çok izlenen).
+Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 V4 Devlet Hst · 24 GAÜN · 25 Havalimanı · 26 Anpa · 27 V13 Yaşar Torun · 28 Havaalanı Kavşağı · 29 V19 Bossan · 30 Diş Hekimliği.
+Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
+Günsev Şehitkamil 6b1c6ff21e623e6e5af1af0d
+V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
+Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
+Binevler Şahinbey 6b244174c5709232d8bfb207
+Hal-3 Şehitkamil 6b1c6ff36f5bcb3838d61882
+Keferdiz Nurdağı 6b212b92e2b1b883dfe05e2e
+KÜSGET Şehitkamil 6b1c6ff0417b7a6da0f3f494
+V12 Selçuklu Şahinbey 6b283b38be1551a467d479d1
+TOKİ Nurdağı 6b21857143c8388dcbab10c4
+HKÜ Şahinbey 6b244173aff83a1dbb8d3ed5
+Eşref Bitlis Şehitkamil 6b1c6fec4dc94599653b9cdc
+Antep Lisesi karlı Şahinbey 6b1c6fea1e623e6e5af1af06 (metin "Karlı Antep'te burası neresi? ❄️")
+V17 TÜV Şehitkamil 6b283b3e7d05501a253cb3ee
+V15 Şehreküstü Şahinbey 6b283b404068b6b35bd440fe
+V22 Nikah Salonu Şehitkamil 6b283b44be1551a467d479e1
+V14 Şahinbey Bld Şahinbey 6b283b4dbe1551a467d479ed
+Hal-1 Şehitkamil 6b283b423bc763acbf48b63e
+Ünaldı Şahinbey 6b1c6fefda0a39739a515893
+Hal-2 Şehitkamil 6b1c6fed1e623e6e5af1af07
+V8 Kütüphane Şahinbey 6b283b5315ed6f0fc06d3d3d
+V5 Tül Kahvesi Şehitkamil 6b283b51d7eb602cef3ed07d
+V9 Güvercinler Şahinbey 6b283b5515ed6f0fc06d3d3e
+V10 Akkent Camii Şahinbey 6b283b577d05501a253cb40e
+V11 Güneş Karataş Şahinbey 6b283b59d7eb602cef3ed086
 YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu: X\n#gaziantep #antep #antepteneresi #x #shorts", başlık "Burası Antep'te neresi? 🤔 İpucu: X #shorts", type short, kategori 19, public, madeForKids false.
