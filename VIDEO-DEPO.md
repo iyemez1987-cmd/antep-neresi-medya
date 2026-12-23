@@ -66,7 +66,7 @@ Yayınlandı: 20 Ara 23:37 23 Nisan ağaç (en çok izlenen).
 Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 V4 Devlet Hst · 24 GAÜN · 25 Havalimanı · 26 Anpa · 27 V13 Yaşar Torun · 28 Havaalanı Kavşağı · 29 V19 Bossan · 30 Diş Hekimliği · 31 Günsev · 1 Oca V37 Aktoprak.
 Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
 V38 Yeşilvadi köprülü kavşak Şahinbey 6b2b6862a5ba76874b6aad35
-V39 Burç Ormanı Şahinbey (asset id aşağıda)
+V39 Burç Ormanı Şahinbey 6b2b92f9119f6d11d6fad08d
 V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
 Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
 Binevler Şahinbey 6b244174c5709232d8bfb207
