@@ -46,6 +46,8 @@
 | 36 | Osmanlı Camii meydanı (Osmanlı Camii Gençlik Merkezi) | Şahinbey | 21 Ara 20:00 |
 | 34 | Binevler üniversite yolu / Fıstık Araştırma (akşam gökyüzü) | Şahinbey | 18 Ara 20:00 |
 | 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 19 Ara 13:00 |
+| 37 | Aktoprak Mercedes-Benz / Togg bayi kavşağı (Yusufoğlu market, Aktoprak kemeri) | Şehitkamil | 23 Ara 20:00 |
+| 38 | Yeşilvadi 3 katlı köprülü kavşak (gece) | Şahinbey | 24 Ara 20:00 |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
