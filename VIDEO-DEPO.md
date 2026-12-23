@@ -48,6 +48,7 @@
 | 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 19 Ara 13:00 |
 | 37 | Aktoprak Mercedes-Benz / Togg bayi kavşağı (Yusufoğlu market, Aktoprak kemeri) | Şehitkamil | 23 Ara 20:00 |
 | 38 | Yeşilvadi 3 katlı köprülü kavşak (gece) | Şahinbey | 24 Ara 20:00 |
+| 39 | Burç Ormanı / Hayvanat Bahçesi yolu, Turizm Uygulama Oteli | Şahinbey | 26 Ara 20:00 (25 Ara boş: arka arkaya Şahinbey olmasın) |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
@@ -65,6 +66,7 @@ Yayınlandı: 20 Ara 23:37 23 Nisan ağaç (en çok izlenen).
 Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 V4 Devlet Hst · 24 GAÜN · 25 Havalimanı · 26 Anpa · 27 V13 Yaşar Torun · 28 Havaalanı Kavşağı · 29 V19 Bossan · 30 Diş Hekimliği · 31 Günsev · 1 Oca V37 Aktoprak.
 Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
 V38 Yeşilvadi köprülü kavşak Şahinbey 6b2b6862a5ba76874b6aad35
+V39 Burç Ormanı Şahinbey (asset id aşağıda)
 V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
 Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
 Binevler Şahinbey 6b244174c5709232d8bfb207
@@ -93,3 +95,4 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 ## Doğru cevaplar (yeni)
 - V37 Aktoprak: Aktoprak / Mercedes-Benz bayi / Togg / Yusufoğlu (Güccüge de Aktoprak'ın eski adı)
 - V38 Yeşilvadi: Yeşilvadi köprülü kavşak / 3 katlı kavşak / Yeşilvadi
+- V39 Burç: Burç Ormanı / Burç Tabiat Parkı / Hayvanat bahçesi (zoo) yolu / Turizm Uygulama Oteli
