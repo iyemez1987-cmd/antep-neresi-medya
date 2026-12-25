@@ -48,6 +48,7 @@
 | 32 | Havaalanı Kavşağı (belde tabelaları) | Oğuzeli | 19 Ara 13:00 |
 | 37 | Aktoprak Mercedes-Benz / Togg bayi kavşağı (Yusufoğlu market, Aktoprak kemeri) | Şehitkamil | 23 Ara 20:00 |
 | 38 | Yeşilvadi 3 katlı köprülü kavşak (gece) | Şahinbey | 24 Ara 20:00 |
+| 22b | Şehitkamil Nikah Salonu (YENİDEN KURGU) | Şehitkamil | 25 Ara 20:00 |
 | 39 | Burç Ormanı / Hayvanat Bahçesi yolu, Turizm Uygulama Oteli | Şahinbey | 26 Ara 20:00 (25 Ara boş: arka arkaya Şahinbey olmasın) |
 
 ## Yedekte (sırası bekleyen)
@@ -96,3 +97,8 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 - V37 Aktoprak: Aktoprak / Mercedes-Benz bayi / Togg / Yusufoğlu (Güccüge de Aktoprak'ın eski adı)
 - V38 Yeşilvadi: Yeşilvadi köprülü kavşak / 3 katlı kavşak / Yeşilvadi
 - V39 Burç: Burç Ormanı / Burç Tabiat Parkı / Hayvanat bahçesi (zoo) yolu / Turizm Uygulama Oteli
+
+## Yeni düzen (25 Ara, kullanıcı kararı)
+- Ayrıca çekime çıkılmayacak; kullanıcı yolda/işte ilginç yer görünce çekecek.
+- Günde en fazla 1 video (20:00). Yeni video yoksa eski az izlenen videoların YENİDEN KURGUSU (farklı açılış, sıra, müzik) konur.
+- Yeniden kurgu adayları: Sebze Hali 1-2, Ünaldı, Selçuklu, TÜV, Şehreküstü, Şahinbey Bld, Antep Lisesi karlı, Tül Kahvesi, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
