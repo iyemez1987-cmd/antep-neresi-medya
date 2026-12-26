@@ -72,7 +72,6 @@ V39 Burç Ormanı Şahinbey 6b2b92f9119f6d11d6fad08d
 V40 Mavera Şahinbey 6b2fa7a2c070b81a60d3f5c4
 V41 Protokol Yolu Şahinbey 6b2fae996744d51de7467d84
 V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
-Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
 Binevler Şahinbey 6b244174c5709232d8bfb207
 Hal-3 Şehitkamil 6b1c6ff36f5bcb3838d61882
 Keferdiz Nurdağı 6b212b92e2b1b883dfe05e2e
