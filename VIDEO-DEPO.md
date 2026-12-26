@@ -51,6 +51,7 @@
 | 22b | Şehitkamil Nikah Salonu (YENİDEN KURGU) | Şehitkamil | 25 Ara 20:00 |
 | 39 | Burç Ormanı / Hayvanat Bahçesi yolu, Turizm Uygulama Oteli | Şahinbey | 26 Ara 20:00 (25 Ara boş: arka arkaya Şahinbey olmasın) |
 | 40 | Mavera Kongre ve Sanat Merkezi (GAÜN yanı, Atatürk LED ekranlı) — tabela hafif bulanık | Şahinbey | 28 Ara 20:00 IG+TT (asset 6b2fa7a2c070b81a60d3f5c4) |
+| 41 | Protokol Yolu (Şehreküstü itfaiyesinin ilerisi, toptancılar: Kılıç Toptan, Karakaş, Polat Cam) — araç bandı bulanık | Şahinbey | 30 Ara 20:00 IG+TT (asset 6b2fae996744d51de7467d84). 27 ve 29 Ara: Şahinbey OLMAYAN yeniden kurgu lazım |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
@@ -69,6 +70,7 @@ Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 
 Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
 V39 Burç Ormanı Şahinbey 6b2b92f9119f6d11d6fad08d
 V40 Mavera Şahinbey 6b2fa7a2c070b81a60d3f5c4
+V41 Protokol Yolu Şahinbey 6b2fae996744d51de7467d84
 V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
 Anka Şehitkamil 6b1c6ff5b38b7d60a2db4b3b
 Binevler Şahinbey 6b244174c5709232d8bfb207
@@ -99,6 +101,7 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 - V38 Yeşilvadi: Yeşilvadi köprülü kavşak / 3 katlı kavşak / Yeşilvadi
 - V39 Burç: Burç Ormanı / Burç Tabiat Parkı / Hayvanat bahçesi (zoo) yolu / Turizm Uygulama Oteli
 - V40 Mavera: Mavera Kongre ve Sanat Merkezi / Mavera / GAÜN kongre merkezi (sadece "GAÜN"/"üniversite" yarım doğru → yerin adını da yaz)
+- V41 Protokol Yolu: Protokol Yolu / toptancılar caddesi (Şehreküstü itfaiye ilerisi). Sadece "Şehreküstü" → yerin adını da yaz
 
 ## Yeni düzen (25 Ara, kullanıcı kararı)
 - Ayrıca çekime çıkılmayacak; kullanıcı yolda/işte ilginç yer görünce çekecek.
