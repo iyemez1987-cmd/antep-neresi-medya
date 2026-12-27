@@ -69,7 +69,6 @@ Kullanıcı: "en çok tutanlardan başla" → sıra IG+TikTok izlenmesine göre.
 Yayınlandı: 20 Ara 23:37 23 Nisan ağaç (en çok izlenen).
 Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 V4 Devlet Hst · 24 GAÜN · 25 Havalimanı · 26 Anpa · 27 V13 Yaşar Torun · 28 Havaalanı Kavşağı · 29 V19 Bossan · 30 Diş Hekimliği · 31 Günsev · 1 Oca V37 Aktoprak · 2 Oca Haznevi · 3 Oca V38 Yeşilvadi (hepsi 21:00).
 Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
-V39 Burç Ormanı Şahinbey 6b2b92f9119f6d11d6fad08d
 V40 Mavera Şahinbey 6b2fa7a2c070b81a60d3f5c4
 V41 Protokol Yolu Şahinbey 6b2fae996744d51de7467d84
 V7 Karataş Şahinbey 6b283b3b5578e7863c2c9af3
