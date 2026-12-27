@@ -51,8 +51,9 @@
 | 22b | Şehitkamil Nikah Salonu (YENİDEN KURGU) | Şehitkamil | 25 Ara 20:00 |
 | 39 | Burç Ormanı / Hayvanat Bahçesi yolu, Turizm Uygulama Oteli | Şahinbey | 26 Ara 20:00 (25 Ara boş: arka arkaya Şahinbey olmasın) |
 | 40 | Mavera Kongre ve Sanat Merkezi (GAÜN yanı, Atatürk LED ekranlı) — tabela hafif bulanık | Şahinbey | 28 Ara 20:00 IG+TT (asset 6b2fa7a2c070b81a60d3f5c4) |
-| 41 | Protokol Yolu (Şehreküstü itfaiyesinin ilerisi, toptancılar: Kılıç Toptan, Karakaş, Polat Cam) — araç bandı bulanık | Şahinbey | 30 Ara 20:00 IG+TT (asset 6b2fae996744d51de7467d84). 29 Ara: Şahinbey OLMAYAN yeniden kurgu lazım (öneri: V5 Tül Kahvesi) |
+| 41 | Protokol Yolu (Şehreküstü itfaiyesinin ilerisi, toptancılar: Kılıç Toptan, Karakaş, Polat Cam) — araç bandı bulanık | Şahinbey | 30 Ara 20:00 IG+TT (asset 6b2fae996744d51de7467d84). 29 Ara: V5b Tül Kahvesi |
 | 17b | TÜV Muayene İstasyonu — yeniden kurgu (farklı açılış/sıra/müzik) | Şehitkamil | 27 Ara 20:00 IG+TT (asset 6b2faf8dc070b81a60d40032) |
+| 5b | Tül Kahvesi — yeniden kurgu (gece yağmur; yakın plakalı kare çıkarıldı) | Şehitkamil | 29 Ara 20:00 IG+TT (asset 6b3101f95f8e78542d8e8021) |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
@@ -96,6 +97,7 @@ V11 Güneş Karataş Şahinbey 6b283b59d7eb602cef3ed086
 YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu: X\n#gaziantep #antep #antepteneresi #x #shorts", başlık "Burası Antep'te neresi? 🤔 İpucu: X #shorts", type short, kategori 19, public, madeForKids false.
 
 ## Doğru cevaplar (yeni)
+- V5b Tül Kahvesi (29 Ara): Tül Kahvesi (Şehitkamil)
 - V17b TÜV (27 Ara): TÜV / araç muayene istasyonu (Şehitkamil)
 - V37 Aktoprak: Aktoprak / Mercedes-Benz bayi / Togg / Yusufoğlu (Güccüge de Aktoprak'ın eski adı)
 - V38 Yeşilvadi: Yeşilvadi köprülü kavşak / 3 katlı kavşak / Yeşilvadi
@@ -106,4 +108,4 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 ## Yeni düzen (25 Ara, kullanıcı kararı)
 - Ayrıca çekime çıkılmayacak; kullanıcı yolda/işte ilginç yer görünce çekecek.
 - Günde en fazla 1 video (20:00). Yeni video yoksa eski az izlenen videoların YENİDEN KURGUSU (farklı açılış, sıra, müzik) konur.
-- Yeniden kurgu adayları (TÜV yapıldı 27 Ara): Sebze Hali 1-2, Ünaldı, Selçuklu, Şehreküstü, Şahinbey Bld, Antep Lisesi karlı, Tül Kahvesi, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
+- Yeniden kurgu adayları (TÜV 27 Ara, Tül Kahvesi 29 Ara yapıldı): Sebze Hali 1-2, Ünaldı, Selçuklu, Şehreküstü, Şahinbey Bld, Antep Lisesi karlı, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
