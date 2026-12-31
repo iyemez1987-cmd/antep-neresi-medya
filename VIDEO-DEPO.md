@@ -57,6 +57,7 @@
 | Hal-1b | Sebze Hali — yeniden kurgu (plakalı kamyon klibi çıkarıldı) | Şehitkamil | 31 Ara 20:00 IG+TT (asset 6b32534fe79b84b13771870a) |
 | 15b | Şehreküstü — yeniden kurgu | Şahinbey | 1 Oca 20:00 IG+TT (asset 6b33a4c81503a7f086c65cca) |
 | 29b | Keferdiz Şelalesi — yeniden kurgu | Nurdağı | 2 Oca 20:00 IG+TT (asset 6b34f57c2a84d7a2711ef614) |
+| 12b | Selçuklu Gençlik Merkezi — yeniden kurgu | Şahinbey | 3 Oca 20:00 IG+TT (asset 6b3647b1e91b07b2f631b6e2) |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
@@ -72,7 +73,7 @@ Buffer ücretsiz plan: YouTube'da günde 1 gönderi (KAYAN 24 SAAT: iki gönderi
 Kullanıcı: "en çok tutanlardan başla" → sıra IG+TikTok izlenmesine göre.
 Yayınlandı: 20 Ara 23:37 23 Nisan ağaç (en çok izlenen).
 Planlandı: 21 Ara 13:00 Haznevi · 22 Ara 20:00 Osmanlı Camii · 18:00'de: 23 V4 Devlet Hst · 24 GAÜN · 25 Havalimanı · 26 Anpa · 27 V13 Yaşar Torun · 28 Havaalanı Kavşağı · 29 V19 Bossan · 30 Diş Hekimliği · 31 Günsev · 1 Oca V37 Aktoprak · 2 Oca Haznevi · 3 Oca V38 Yeşilvadi (hepsi 21:00).
-!! 29 Ara: Buffer ücretsiz planda YENİ otomatik YouTube planlamasını kapattı ("Automatic publishing to YouTube is not available on the Free plan"). 29 Ara'daki planlı gönderi de 'daily posting limit' hatasıyla YAYINLANMADI — planlılar da düşebilir; yenisi eklenemiyor — kullanıcının kararı bekleniyor.
+!! 29 Ara: Buffer ücretsiz planda YENİ otomatik YouTube planlamasını kapattı ("Automatic publishing to YouTube is not available on the Free plan"). 29 Ara'daki planlı gönderi de 'daily posting limit' hatasıyla YAYINLANMADI — 30 Ara'daki de aynı hatayla düştü — planlılar artık yayınlanmıyor; yenisi eklenemiyor — kullanıcının kararı bekleniyor.
 Sırada (yer açıldıkça her gün 18:00; ad, ipucu, Buffer asset id):
 V40 Mavera Şahinbey 6b2fa7a2c070b81a60d3f5c4
 V41 Protokol Yolu Şahinbey 6b2fae996744d51de7467d84
@@ -100,6 +101,7 @@ V11 Güneş Karataş Şahinbey 6b283b59d7eb602cef3ed086
 YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu: X\n#gaziantep #antep #antepteneresi #x #shorts", başlık "Burası Antep'te neresi? 🤔 İpucu: X #shorts", type short, kategori 19, public, madeForKids false.
 
 ## Doğru cevaplar (yeni)
+- V12b Selçuklu (3 Oca): Selçuklu Gençlik Merkezi (Şahinbey)
 - V29b Keferdiz (2 Oca): Keferdiz Şelalesi / Sakçagözü (Nurdağı)
 - V15b Şehreküstü (1 Oca): Şehreküstü (Şahinbey)
 - Hal-1b Sebze Hali (31 Ara): Sebze Hali / meyve-sebze hali / Gatem hal (Şehitkamil)
@@ -114,4 +116,4 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 ## Yeni düzen (25 Ara, kullanıcı kararı)
 - Ayrıca çekime çıkılmayacak; kullanıcı yolda/işte ilginç yer görünce çekecek.
 - Günde en fazla 1 video (20:00). Yeni video yoksa eski az izlenen videoların YENİDEN KURGUSU (farklı açılış, sıra, müzik) konur.
-- Yeniden kurgu adayları (TÜV 27 Ara, Tül Kahvesi 29 Ara, Sebze Hali 31 Ara, Şehreküstü 1 Oca, Keferdiz 2 Oca yapıldı): Sebze Hali 2, Ünaldı, Selçuklu, Şahinbey Bld, Antep Lisesi karlı, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
+- Yeniden kurgu adayları (TÜV 27 Ara, Tül Kahvesi 29 Ara, Sebze Hali 31 Ara, Şehreküstü 1 Oca, Keferdiz 2 Oca, Selçuklu 3 Oca yapıldı): Sebze Hali 2, Ünaldı, Şahinbey Bld, Antep Lisesi karlı, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
