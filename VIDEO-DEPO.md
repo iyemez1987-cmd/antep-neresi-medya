@@ -57,7 +57,8 @@
 | Hal-1b | Sebze Hali — yeniden kurgu (plakalı kamyon klibi çıkarıldı) | Şehitkamil | 31 Ara 20:00 IG+TT (asset 6b32534fe79b84b13771870a) |
 | 15b | Şehreküstü — yeniden kurgu | Şahinbey | 1 Oca 20:00 IG+TT (asset 6b33a4c81503a7f086c65cca) |
 | 29b | Keferdiz Şelalesi — yeniden kurgu | Nurdağı | 2 Oca 20:00 IG+TT (asset 6b34f57c2a84d7a2711ef614) |
-| 12b | Selçuklu Gençlik Merkezi — yeniden kurgu | Şahinbey | 3 Oca 20:00 IG+TT (asset 6b3647b1e91b07b2f631b6e2) |
+| 42 | Galle Park (Şahinbey Belediyesi parkı) — YENİ | Şahinbey | 3 Oca 20:00 IG+TT (asset 6b3781f23334fdbea48d9f3c) |
+| 12b | Selçuklu Gençlik Merkezi — yeniden kurgu | Şahinbey | 5 Oca 20:00 IG+TT (3 Oca'dan kaydırıldı) (asset 6b3647b1e91b07b2f631b6e2) |
 
 ## Yedekte (sırası bekleyen)
 | No | Yer | İlçe | Dosya |
@@ -101,7 +102,9 @@ V11 Güneş Karataş Şahinbey 6b283b59d7eb602cef3ed086
 YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu: X\n#gaziantep #antep #antepteneresi #x #shorts", başlık "Burası Antep'te neresi? 🤔 İpucu: X #shorts", type short, kategori 19, public, madeForKids false.
 
 ## Doğru cevaplar (yeni)
-- V12b Selçuklu (3 Oca): Selçuklu Gençlik Merkezi (Şahinbey)
+- 1 Oca kullanıcı kararı: Tül Kahvesi videosunda "Şehitkamil Devlet Hastanesi/çocuk hastanesi", Protokol Yolu videosunda "Tekstilkent" DOĞRU sayılır.
+- V42 Galle Park (3 Oca): Galle Park (Şahinbey)
+- V12b Selçuklu (5 Oca): Selçuklu Gençlik Merkezi (Şahinbey)
 - V29b Keferdiz (2 Oca): Keferdiz Şelalesi / Sakçagözü (Nurdağı)
 - V15b Şehreküstü (1 Oca): Şehreküstü (Şahinbey)
 - Hal-1b Sebze Hali (31 Ara): Sebze Hali / meyve-sebze hali / Gatem hal (Şehitkamil)
