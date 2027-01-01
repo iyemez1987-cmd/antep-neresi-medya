@@ -58,6 +58,7 @@
 | 15b | Şehreküstü — yeniden kurgu | Şahinbey | 1 Oca 20:00 IG+TT (asset 6b33a4c81503a7f086c65cca) |
 | 29b | Keferdiz Şelalesi — yeniden kurgu | Nurdağı | 2 Oca 20:00 IG+TT (asset 6b34f57c2a84d7a2711ef614) |
 | 42 | Galle Park (Şahinbey Belediyesi parkı) — YENİ | Şahinbey | 3 Oca 20:00 IG+TT (asset 6b3781f23334fdbea48d9f3c) |
+| 31b | Gaziantep Havalimanı — yeniden kurgu (plakalı otobüs klibi çıkarıldı) | Oğuzeli | 4 Oca 20:00 IG+TT (asset 6b37993e8396a525d2ace232) |
 | 12b | Selçuklu Gençlik Merkezi — yeniden kurgu | Şahinbey | 5 Oca 20:00 IG+TT (3 Oca'dan kaydırıldı) (asset 6b3647b1e91b07b2f631b6e2) |
 
 ## Yedekte (sırası bekleyen)
@@ -103,6 +104,7 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 
 ## Doğru cevaplar (yeni)
 - 1 Oca kullanıcı kararı: Tül Kahvesi videosunda "Şehitkamil Devlet Hastanesi/çocuk hastanesi", Protokol Yolu videosunda "Tekstilkent" DOĞRU sayılır.
+- V31b Havalimanı (4 Oca): Gaziantep Havalimanı / Oğuzeli havaalanı
 - V42 Galle Park (3 Oca): Galle Park (Şahinbey)
 - V12b Selçuklu (5 Oca): Selçuklu Gençlik Merkezi (Şahinbey)
 - V29b Keferdiz (2 Oca): Keferdiz Şelalesi / Sakçagözü (Nurdağı)
@@ -119,4 +121,4 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 ## Yeni düzen (25 Ara, kullanıcı kararı)
 - Ayrıca çekime çıkılmayacak; kullanıcı yolda/işte ilginç yer görünce çekecek.
 - Günde en fazla 1 video (20:00). Yeni video yoksa eski az izlenen videoların YENİDEN KURGUSU (farklı açılış, sıra, müzik) konur.
-- Yeniden kurgu adayları (TÜV 27 Ara, Tül Kahvesi 29 Ara, Sebze Hali 31 Ara, Şehreküstü 1 Oca, Keferdiz 2 Oca, Selçuklu 3 Oca yapıldı): Sebze Hali 2, Ünaldı, Şahinbey Bld, Antep Lisesi karlı, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
+- Yeniden kurgu adayları (TÜV 27 Ara, Tül Kahvesi 29 Ara, Sebze Hali 31 Ara, Şehreküstü 1 Oca, Keferdiz 2 Oca, Selçuklu 5 Oca, Havalimanı 4 Oca yapıldı): Sebze Hali 2, Ünaldı, Şahinbey Bld, Antep Lisesi karlı, Güvercinler, Akkent, Kütüphane, Güneş Karataş.
