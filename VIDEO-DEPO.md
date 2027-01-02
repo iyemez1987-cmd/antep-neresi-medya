@@ -59,6 +59,7 @@
 | 29b | Keferdiz Şelalesi — yeniden kurgu | Nurdağı | 2 Oca 20:00 IG+TT (asset 6b34f57c2a84d7a2711ef614) |
 | 42 | Galle Park (Şahinbey Belediyesi parkı) — YENİ | Şahinbey | 3 Oca 20:00 IG+TT (asset 6b3781f23334fdbea48d9f3c) |
 | 31b | Gaziantep Havalimanı — yeniden kurgu (plakalı otobüs klibi çıkarıldı) | Oğuzeli | 4 Oca 20:00 IG+TT (asset 6b37993e8396a525d2ace232) |
+| 30b | Nurdağı TOKİ — yeniden kurgu (foto) | Nurdağı | 6 Oca 20:00 IG+TT (asset 6b38ea35a48f01aa3e276b74) |
 | 12b | Selçuklu Gençlik Merkezi — yeniden kurgu | Şahinbey | 5 Oca 20:00 IG+TT (3 Oca'dan kaydırıldı) (asset 6b3647b1e91b07b2f631b6e2) |
 
 ## Yedekte (sırası bekleyen)
@@ -104,6 +105,7 @@ YouTube metni: "Burası Antep'te neresi? 🤔 Bildiysen yoruma yaz! 📍 İpucu:
 
 ## Doğru cevaplar (yeni)
 - 1 Oca kullanıcı kararı: Tül Kahvesi videosunda "Şehitkamil Devlet Hastanesi/çocuk hastanesi", Protokol Yolu videosunda "Tekstilkent" DOĞRU sayılır.
+- V30b Nurdağı TOKİ (6 Oca): TOKİ / deprem konutları (Nurdağı)
 - V31b Havalimanı (4 Oca): Gaziantep Havalimanı / Oğuzeli havaalanı
 - V42 Galle Park (3 Oca): Galle Park (Şahinbey)
 - V12b Selçuklu (5 Oca): Selçuklu Gençlik Merkezi (Şahinbey)
